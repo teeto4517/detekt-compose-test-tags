@@ -1,0 +1,5 @@
+pre-commit:
+  jobs:
+    - name: compose test tags
+      glob: "*.kt"
+      run: scripts/check-test-tags.sh {staged_files}

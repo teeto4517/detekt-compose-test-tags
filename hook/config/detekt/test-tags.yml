@@ -1,0 +1,28 @@
+# Shared defaults. Put team settings in test-tags-team.yml.
+build:
+  maxIssues: 0
+
+config:
+  # detekt does not know custom rule sets, so skip validation for this file only.
+  validation: false
+
+console-reports:
+  active: true
+  # Keep only LiteFindingsReport, which prints one line per finding.
+  exclude:
+    - 'ProjectStatisticsReport'
+    - 'ComplexityReport'
+    - 'NotificationReport'
+    - 'FindingsReport'
+    - 'FileBasedFindingsReport'
+
+test-tags:
+  MissingTestTag:
+    active: true
+    excludes: ['**/build/**', '**/*Test/**', '**/test/**']
+    tagNames: ['testTag']
+  TestTagName:
+    # Does nothing until a team sets a pattern in test-tags-team.yml.
+    active: true
+    excludes: ['**/build/**', '**/*Test/**', '**/test/**']
+    pattern: ''

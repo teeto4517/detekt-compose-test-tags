@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+git diff --cached --name-only --diff-filter=ACMR -z -- '*.kt' \
+  | xargs -0 scripts/check-test-tags.sh

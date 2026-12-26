@@ -1,0 +1,17 @@
+# Your team's settings. Anything set here replaces the same option in test-tags.yml.
+# Keep test-tags.yml as shipped so it can be updated without losing these.
+test-tags:
+  MissingTestTag:
+    # Your design system composables, for example ['AppButton', 'AppInputText'].
+    additionalComponents: []
+    # Composables your team does not want reported, for example ['Slider'].
+    ignoredComponents: []
+    # Names that set a tag. Keep 'testTag' and add your own, for example ['testTag', 'qaTag'].
+    # tagNames: ['testTag']
+  TestTagName:
+    # Regular expression every tag must match. This one enforces screen_element_action.
+    # pattern: '[a-z0-9]+(_[a-z0-9]+){2,}'
+    # Objects that hold your tag constants.
+    # tagObjects: ['TestTags']
+    # If you changed tagNames above, repeat it here.
+    # tagNames: ['testTag']
